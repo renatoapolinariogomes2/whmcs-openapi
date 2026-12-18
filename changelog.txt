@@ -1,0 +1,93 @@
+#Version 3.0.9
+WOAAPI::getMailer hostname fix WHMCS 7.x/8.1.x
+
+#Version 3.0.8
+WOAAPI::getMailer fix WHMCS 8
+WOADB:loadFromConfig - Fix Path for Windows
+WOAAPI::Decrypt shortcut function
+
+#Version 3.0.5
+Mailer fix WHMCS 8 - SMTP
+
+#Version 3.0.5
+Mailer fix WHMCS 7
+
+#Version 3.0.4
+#Version 3.0.3
+-WHMCS 7.9 PHPMailer Fix (again)
+
+#Version 3.0.2
+-WOADB:buildSQL() order & limit params
+-WOAPI:sendEmail() send Email include the WHMCS css
+
+#Version 3.0.1
+-WOADB:update() function fix on NULL values
+
+#Version 3.0
+-WOADB: Lot improvements
+- With simple changes you can use this class to any custom project
+
+#Version 2.2
+-WOAAPI::sendEmail to email check fix
+
+#Version 2.1
+-WOADB:isNULL() string compare to uppercase
+-WOAAPI::sendEmail add SMTP support with mail() failback
+
+#Version 2.0
+-WOADB:isNULL() checks for NULL
+-WOADB:buildSQL() build SQL and get sql query string
+-WOADB:select() select sql function executes the query of buildSQL()
+
+#Version 1.9
+-WOADB:fetch_array() fix for mysqli
+-WOAAPI::getRemoteData() fix
+-WOADBCapsule class prepare
+
+#Version 1.8
+-WOAAPI::getCountiesDetails() new function
+-WOADB:getCountries() /getCallingCodes() re-implementation
+
+#Version 1.7
+-WOAAPI::getAddonLanguage() override fix & 3rd parameter added fall back
+-WOADB:getValue() add to retrive single result
+-WOAFORM:pagination() added
+
+#Version 1.6
+-WOAAPI::getAddonLanguage() fix & override support
+-Fixes & Improvements
+
+#Version 1.5
+-WOAPI fatal error fixed
+-WOAClientarea:initialize() parameter removed
+
+#Version 1.4
+-WOAAPI::getAddonLanguage() added
+-WOAAPI::getLang() 2nd parameter removed
+
+#Version 1.3
+-WOAAPI::SetEmailHash() Removed
+-WOAAPI::sendEmail PHPMailer compatible
+
+#Version 1.2.3
+-WOAAPI::E-mail Hash
+-WOAAPI::SetEmailHash() & setTimout() functions
+-WOAAPI::setConfig fucntion fixed
+
+#Version 1.2.2
+-Addon Module now checks for update
+-WOAPI::getVersion() new function
+-Only WOAPI:$version stores the version numbering of WOP
+
+#Version 1.2.1
+-Update Server Added
+
+#Version 1.2.0
+- WOAPI::redirect() fixed
+- WOADB:Fetch query fixed on empty resource
+
+#Version 1.1
+- Major Bugs Fixes
+
+#Version 1.0
+-First Release
